@@ -1,5 +1,9 @@
 # Makemore
 
+> [!NOTE]
+> These are older study notes kept here for reference.
+> For current ML tools and open models, see [tokentax](https://github.com/Anri-Lombard/tokentax), [sallm](https://github.com/Anri-Lombard/sallm), and [@Anri-Lombard](https://github.com/Anri-Lombard).
+
 Makemore simply makes more of what it is given. It uses multiple character-level language models that predict the next letter in a sequence of letters.
 
 interestingly one of the models is a transformer similar to the one used in GPT-3, which is kind of a big deal.
